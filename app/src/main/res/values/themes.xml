@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ExpenseTrackerAppAdmin" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryContainer">@color/color_primary_dark</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="android:statusBarColor">@color/color_primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorBackground">?attr/colorSurface</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_on_surface</item>
+        <item name="colorOutline">@color/color_card_stroke</item>
+    </style>
+
+    <style name="Theme.ExpenseTrackerAppAdmin" parent="Base.Theme.ExpenseTrackerAppAdmin" />
+
+    <style name="Widget.ExpenseTrackerAppAdmin.SectionCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardUseCompatPadding">true</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="Widget.ExpenseTrackerAppAdmin.SectionTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.ExpenseTrackerAppAdmin.SectionBody" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+</resources>

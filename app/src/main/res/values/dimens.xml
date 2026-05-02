@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_xs">2dp</dimen>
+    <dimen name="spacing_sm">4dp</dimen>
+    <dimen name="spacing_md">8dp</dimen>
+    <dimen name="spacing_lg">12dp</dimen>
+    <dimen name="spacing_xl">16dp</dimen>
+    <dimen name="spacing_xxl">20dp</dimen>
+    <dimen name="spacing_3xl">24dp</dimen>
+    <dimen name="spacing_4xl">32dp</dimen>
+    <dimen name="card_corner_radius">20dp</dimen>
+    <dimen name="chip_corner_radius">999dp</dimen>
+    <dimen name="section_icon_size">44dp</dimen>
+    <dimen name="section_icon_inner_size">24dp</dimen>
+    <dimen name="body_text_size">14sp</dimen>
+    <dimen name="caption_text_size">12sp</dimen>
+</resources>

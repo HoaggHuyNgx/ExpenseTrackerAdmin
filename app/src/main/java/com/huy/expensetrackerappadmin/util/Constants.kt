@@ -1,0 +1,45 @@
+package com.huy.expensetrackerappadmin.util
+
+object Constants {
+    const val DATABASE_NAME = "expense_tracker_app_admin.db"
+    const val DATABASE_VERSION = 4
+
+    const val TABLE_PROJECTS = "projects"
+    const val TABLE_EXPENSES = "expenses"
+
+    const val COLUMN_ID = "id"
+    const val COLUMN_PROJECT_ID = "project_id"
+    const val COLUMN_PROJECT_CODE = "project_code"
+    const val COLUMN_PROJECT_NAME = "project_name"
+    const val COLUMN_DESCRIPTION = "description"
+    const val COLUMN_START_DATE = "start_date"
+    const val COLUMN_END_DATE = "end_date"
+    const val COLUMN_OWNER = "owner"
+    const val COLUMN_STATUS = "status"
+    const val COLUMN_BUDGET = "budget"
+    const val COLUMN_SPECIAL_REQUIREMENTS = "special_requirements"
+    const val COLUMN_CLIENT_INFO = "client_info"
+    const val COLUMN_FIREBASE_KEY = "firebase_key"
+    const val COLUMN_CREATED_AT = "created_at"
+    const val COLUMN_UPDATED_AT = "updated_at"
+    const val COLUMN_IS_SYNCED = "is_synced"
+    const val COLUMN_IS_DELETED = "is_deleted"
+    const val COLUMN_EXPENSE_ID = "expense_id"
+    const val COLUMN_EXPENSE_CODE = "expense_code"
+    const val COLUMN_EXPENSE_DATE = "expense_date"
+    const val COLUMN_AMOUNT = "amount"
+    const val COLUMN_CURRENCY = "currency"
+    const val COLUMN_EXPENSE_TYPE = "expense_type"
+    const val COLUMN_PAYMENT_METHOD = "payment_method"
+    const val COLUMN_CLAIMANT = "claimant"
+    const val COLUMN_PAYMENT_STATUS = "payment_status"
+    const val COLUMN_EXPENSE_DESCRIPTION = "description"
+    const val COLUMN_LOCATION = "location"
+    const val COLUMN_ADDRESS = "address"
+    const val COLUMN_LATITUDE = "latitude"
+    const val COLUMN_LONGITUDE = "longitude"
+
+    const val EXTRA_PROJECT_ID = "extra_project_id"
+    const val EXTRA_EXPENSE_ID = "extra_expense_id"
+    const val EXTRA_IS_EDIT_MODE = "extra_is_edit_mode"
+}

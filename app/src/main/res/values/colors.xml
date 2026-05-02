@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primary">#FF1F6FEB</color>
+    <color name="color_primary_dark">#FF0F3D91</color>
+    <color name="color_secondary">#FF2F80ED</color>
+    <color name="color_background">#FFF8FAFC</color>
+    <color name="color_surface">#FFF8FAFC</color>
+    <color name="color_on_surface">#FF0F172A</color>
+    <color name="color_success">#FF2E7D32</color>
+    <color name="color_warning">#FFF9A825</color>
+    <color name="color_error">#FFC62828</color>
+    <color name="color_muted_text">#FF64748B</color>
+    <color name="color_card_stroke">#FFD8E1EA</color>
+    <color name="color_card_surface">#FFFFFFFF</color>
+    <color name="color_card_surface_alt">#FFF5F8FC</color>
+    <color name="bottom_nav_icon_tint">#FF6B7280</color>
+    <color name="bottom_nav_text_tint">#FF4B5563</color>
+</resources>

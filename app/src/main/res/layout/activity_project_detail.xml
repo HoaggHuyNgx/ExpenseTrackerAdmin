@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fillViewport="true"
+    android:paddingBottom="40dp"
+    tools:context=".ui.project.ProjectDetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_xxl">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorSurface"
+            app:navigationIcon="@drawable/ic_arrow_back_24"
+            app:navigationIconTint="?attr/colorOnSurface"
+            app:title="@string/project_detail_title"
+            app:titleCentered="false"
+            app:titleTextColor="?attr/colorOnSurface" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:layout_marginBottom="@dimen/spacing_xl"
+            style="@style/Widget.ExpenseTrackerAppAdmin.Card">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_xl">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/project_detail_title"
+                    android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption" />
+
+                <TextView
+                    android:id="@+id/textProjectHeadline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Title"
+                    tools:text="Town Hall Renovation" />
+
+                <TextView
+                    android:id="@+id/textProjectSubhead"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                    tools:text="Code: PRJ-001" />
+
+                <TextView
+                    android:id="@+id/textSyncStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="6dp"
+                    android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                    tools:text="Synced" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            style="@style/Widget.ExpenseTrackerAppAdmin.Card">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/project_detail_section_title"
+                    android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Subtitle" />
+
+                <LinearLayout
+                    android:id="@+id/detailRowCode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textRowLabelCode"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Project Code" />
+
+                    <TextView
+                        android:id="@+id/textRowValueCode"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="PRJ-001" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textRowLabelName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Project Name" />
+
+                    <TextView
+                        android:id="@+id/textRowValueName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="Town Hall Renovation" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textRowLabelDescription"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Project Description" />
+
+                    <TextView
+                        android:id="@+id/textRowValueDescription"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="Modernization works" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowStartDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/textRowLabelStartDate"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Start Date" />
+
+                    <TextView
+                        android:id="@+id/textRowValueStartDate"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="2026-04-01" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowEndDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/textRowLabelEndDate"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="End Date" />
+
+                    <TextView
+                        android:id="@+id/textRowValueEndDate"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="2026-06-01" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowOwner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/textRowLabelOwner"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Project Manager / Owner" />
+
+                    <TextView
+                        android:id="@+id/textRowValueOwner"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="Huy Nguyen" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/textRowLabelStatus"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Project Status" />
+
+                    <TextView
+                        android:id="@+id/textRowValueStatus"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="Active" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowBudget"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/textRowLabelBudget"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Project Budget" />
+
+                    <TextView
+                        android:id="@+id/textRowValueBudget"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="£100.00" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardExtraDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone"
+            style="@style/Widget.ExpenseTrackerAppAdmin.Card">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/project_detail_additional_section_title"
+                    android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Subtitle" />
+
+                <LinearLayout
+                    android:id="@+id/detailRowSpecialRequirements"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textRowLabelSpecialRequirements"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Special Requirements" />
+
+                    <TextView
+                        android:id="@+id/textRowValueSpecialRequirements"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="Special requirements value" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/detailRowClientInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textRowLabelClientInfo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Caption"
+                        tools:text="Client / Department Information" />
+
+                    <TextView
+                        android:id="@+id/textRowValueClientInfo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/TextAppearance.ExpenseTrackerAppAdmin.Body"
+                        tools:text="Client information value" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="8dp">
+
+            <Button
+                android:id="@+id/buttonAddExpense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/add_expense"
+                style="@style/Widget.ExpenseTrackerAppAdmin.Button.Primary" />
+
+            <Button
+                android:id="@+id/buttonEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/edit_project"
+                style="@style/Widget.ExpenseTrackerAppAdmin.Button.Secondary" />
+
+            <Button
+                android:id="@+id/buttonDelete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/delete_project"
+                style="@style/Widget.ExpenseTrackerAppAdmin.Button.Danger" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

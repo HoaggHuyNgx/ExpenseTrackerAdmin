@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="project_status_options">
+        <item>@string/project_status_prompt</item>
+        <item>@string/project_status_active</item>
+        <item>@string/project_status_completed</item>
+        <item>@string/project_status_on_hold</item>
+    </string-array>
+
+    <string-array name="project_status_filter_options">
+        <item>@string/all_statuses</item>
+        <item>@string/project_status_active</item>
+        <item>@string/project_status_completed</item>
+        <item>@string/project_status_on_hold</item>
+    </string-array>
+
+    <string-array name="expense_currency_options">
+        <item>@string/expense_currency_prompt</item>
+        <item>@string/expense_currency_gbp</item>
+        <item>@string/expense_currency_usd</item>
+        <item>@string/expense_currency_eur</item>
+        <item>@string/expense_currency_vnd</item>
+    </string-array>
+
+    <string-array name="expense_type_options">
+        <item>@string/expense_type_prompt</item>
+        <item>@string/expense_type_travel</item>
+        <item>@string/expense_type_equipment</item>
+        <item>@string/expense_type_materials</item>
+        <item>@string/expense_type_services</item>
+        <item>@string/expense_type_software_licenses</item>
+        <item>@string/expense_type_labour_costs</item>
+        <item>@string/expense_type_utilities</item>
+        <item>@string/expense_type_miscellaneous</item>
+    </string-array>
+
+    <string-array name="expense_payment_method_options">
+        <item>@string/payment_method_prompt</item>
+        <item>@string/payment_method_cash</item>
+        <item>@string/payment_method_credit_card</item>
+        <item>@string/payment_method_bank_transfer</item>
+        <item>@string/payment_method_cheque</item>
+    </string-array>
+
+    <string-array name="expense_payment_status_options">
+        <item>@string/payment_status_prompt</item>
+        <item>@string/payment_status_paid</item>
+        <item>@string/payment_status_pending</item>
+        <item>@string/payment_status_reimbursed</item>
+    </string-array>
+</resources>
